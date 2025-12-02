@@ -1,0 +1,2 @@
+../Core/Src/flywheel_interface.c:10:6:setFlywheelSpeed	1
+../Core/Src/flywheel_interface.c:22:6:stopFlywheels	1

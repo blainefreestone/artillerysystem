@@ -1,0 +1,6 @@
+../Core/Src/turret_interface.c:17:6:setTurretPitch	16	static
+../Core/Src/turret_interface.c:26:6:getTurretPitch	16	static
+../Core/Src/turret_interface.c:39:6:setTurretRotation	16	static
+../Core/Src/turret_interface.c:53:6:getTurretRotation	16	static
+../Core/Src/turret_interface.c:69:6:turretIsBusy	16	static
+../Core/Src/turret_interface.c:85:6:stopTurretRotation	8	static

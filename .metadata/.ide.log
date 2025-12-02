@@ -1,0 +1,37 @@
+2025-11-13 08:59:26,549 [INFO] Activator:176 - 
+
+
+2025-11-13 08:59:26,552 [INFO] Activator:177 - !SESSION log4j initialized
+2025-11-13 08:59:30,869 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-11-13 08:59:48,146 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2025-11-13 08:59:48,160 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2025-11-13 08:59:48,160 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2025-11-13 08:59:48,161 [WARN] ApiDb:259 - Overriding images path with different value:  => C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2025-11-13 08:59:48,165 [INFO] ApiDb:250 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 08:59:48,166 [INFO] DbMcusAds:125 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 08:59:48,647 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-13 08:59:48,763 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2025-11-13 08:59:48,842 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2025-11-13 08:59:48,842 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2025-11-13 08:59:48,842 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2025-11-13 08:59:48,842 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,842 [INFO] ApiDb:250 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 08:59:48,842 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,842 [INFO] DbMcusAds:125 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 08:59:48,842 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,843 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,843 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-13 08:59:48,905 [INFO] MainPanel:274 - HeapMemory: 268435456
+2025-11-13 08:59:48,978 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2025-11-13 08:59:48,978 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2025-11-13 08:59:48,978 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2025-11-13 08:59:48,979 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,979 [INFO] ApiDb:250 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 08:59:48,979 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,979 [INFO] DbMcusAds:125 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 08:59:48,979 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,979 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder/ => C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder
+2025-11-13 08:59:48,979 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\Blaine Freestone\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-13 08:59:48,998 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2025-11-13 08:59:48,999 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2025-11-13 08:59:49,000 [INFO] PluginManage:310 - Check plugin analytics
